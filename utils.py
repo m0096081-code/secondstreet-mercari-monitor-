@@ -51,3 +51,8 @@ def send_email(cfg: dict, subject: str, body: str):
         s.starttls()
         s.login(user, pwd)
         s.sendmail(user, [to], msg.as_string())
+TARGET_URLS = [
+    # 例: プラダの新着だけを見たいときの一覧URLを入れる
+    "（https://www.2ndstreet.jp/search?keyword=%E6%96%B0%E7%9D%80%E3%80%80%E3%83%90%E3%83%83%E3%82%B0&goodsType=&category=&brand=&color=&size=&conditions=&other=&minPrice=&maxPrice=&shops=&area=&prefecture=&favoriteShops=",
+    # 複数あれば行を増やせます
+]
